@@ -1,0 +1,163 @@
+[
+  {
+    "match_id": "cricket-t20-brisbane-2025-11-25",
+    "sport": "cricket",
+    "competition": "BBL 2025",
+    "stage": "League",
+    "status": "live",
+    "status_detail": "Live · Over 14.2",
+    "start_time_iso": "2025-11-25T08:30:00Z",
+    "venue": "Gabba, Brisbane",
+    "last_updated": "2025-11-25T09:22:12Z",
+    "teams": {
+      "home": {
+        "name": "Brisbane Heat",
+        "short_name": "BHE",
+        "score": "124/3",
+        "wickets": 3,
+        "overs": 14.2,
+        "badge": "heat"
+      },
+      "away": {
+        "name": "Sydney Thunder",
+        "short_name": "STH",
+        "score": "—",
+        "wickets": 0,
+        "overs": 0,
+        "badge": "thunder"
+      }
+    },
+    "live_details": {
+      "overs_completed": 14,
+      "balls_completed": 2,
+      "powerplay": "Complete",
+      "extra_info": "Glenn Maxwell 41*(22)"
+    },
+    "result": {
+      "outcome": null
+    }
+  },
+  {
+    "match_id": "cricket-test-adelaide-2025-11-25",
+    "sport": "cricket",
+    "competition": "Border-Gavaskar Trophy",
+    "stage": "Day 5",
+    "status": "drawn",
+    "status_detail": "Match drawn · Stumps Day 5",
+    "start_time_iso": "2025-11-21T00:00:00Z",
+    "venue": "Adelaide Oval",
+    "last_updated": "2025-11-25T07:03:55Z",
+    "teams": {
+      "home": {
+        "name": "Australia",
+        "short_name": "AUS",
+        "score": "241 & 320/8d",
+        "badge": "aus"
+      },
+      "away": {
+        "name": "India",
+        "short_name": "IND",
+        "score": "389/9d & 188/6",
+        "badge": "ind"
+      }
+    },
+    "live_details": {
+      "extra_info": "India needed 84 runs · 4 wickets left"
+    },
+    "result": {
+      "outcome": "draw",
+      "margin": "Match drawn"
+    }
+  },
+  {
+    "match_id": "soccer-epl-2025-11-25-che-ars",
+    "sport": "soccer",
+    "competition": "Premier League",
+    "stage": "Matchweek 16",
+    "status": "finished",
+    "status_detail": "FT · Chelsea won 2-1",
+    "start_time_iso": "2025-11-25T19:45:00Z",
+    "venue": "Stamford Bridge",
+    "last_updated": "2025-11-25T21:52:10Z",
+    "teams": {
+      "home": {
+        "name": "Chelsea",
+        "short_name": "CHE",
+        "score": "2",
+        "badge": "chelsea"
+      },
+      "away": {
+        "name": "Arsenal",
+        "short_name": "ARS",
+        "score": "1",
+        "badge": "arsenal"
+      }
+    },
+    "result": {
+      "outcome": "home_win",
+      "margin": "Chelsea won by 1 goal",
+      "player_of_match": "Cole Palmer"
+    }
+  },
+  {
+    "match_id": "soccer-mls-2025-11-25-sea-por",
+    "sport": "soccer",
+    "competition": "MLS Cup Playoffs",
+    "stage": "Conference Semi-final",
+    "status": "tied",
+    "status_detail": "90+5' · ET pending",
+    "start_time_iso": "2025-11-25T03:00:00Z",
+    "venue": "Lumen Field",
+    "last_updated": "2025-11-25T04:48:33Z",
+    "teams": {
+      "home": {
+        "name": "Seattle Sounders",
+        "short_name": "SEA",
+        "score": "2",
+        "badge": "sounders"
+      },
+      "away": {
+        "name": "Portland Timbers",
+        "short_name": "POR",
+        "score": "2",
+        "badge": "timbers"
+      }
+    },
+    "live_details": {
+      "minutes_played": 95,
+      "extra_info": "VAR check for handball"
+    },
+    "result": {
+      "outcome": "tie"
+    }
+  },
+  {
+    "match_id": "cricket-odi-chennai-2025-11-26",
+    "sport": "cricket",
+    "competition": "Tri-Series Final",
+    "stage": "Final",
+    "status": "scheduled",
+    "status_detail": "Starts in 12 hours",
+    "start_time_iso": "2025-11-26T08:00:00Z",
+    "venue": "M. A. Chidambaram Stadium",
+    "last_updated": "2025-11-25T06:00:00Z",
+    "teams": {
+      "home": {
+        "name": "India",
+        "short_name": "IND",
+        "score": "-",
+        "badge": "ind"
+      },
+      "away": {
+        "name": "South Africa",
+        "short_name": "SA",
+        "score": "-",
+        "badge": "sa"
+      }
+    },
+    "result": {
+      "outcome": null
+    }
+  }
+]
+
