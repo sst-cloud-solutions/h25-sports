@@ -1,0 +1,510 @@
+{
+  "meta": {
+    "name": "GoalGalaxy",
+    "version": "1.0.0",
+    "description": "Design system for dark fantasy-football dashboard inspired UI."
+  },
+  "tokens": {
+    "colors": {
+      "brand": {
+        "primary": "#097aff",
+        "primarySoft": "#163b8f",
+        "primarySoftHover": "#1b48b3",
+        "primaryStrong": "#0260d1"
+      },
+      "background": {
+        "app": "#05071b",
+        "surface": "#0c0f29",
+        "surfaceAlt": "#121845",
+        "surfaceElevated": "#161d4f",
+        "overlay": "rgba(2, 8, 40, 0.8)"
+      },
+      "border": {
+        "subtle": "rgba(255, 255, 255, 0.04)",
+        "strong": "rgba(255, 255, 255, 0.08)",
+        "focus": "#097aff"
+      },
+      "text": {
+        "primary": "#ffffff",
+        "secondary": "rgba(255, 255, 255, 0.75)",
+        "muted": "rgba(255, 255, 255, 0.55)",
+        "disabled": "rgba(255, 255, 255, 0.32)",
+        "inverse": "#05071b"
+      },
+      "status": {
+        "success": "#1fd286",
+        "warning": "#ffc857",
+        "danger": "#ff4b5c",
+        "info": "#38b6ff"
+      },
+      "chart": {
+        "barHome": "#1fd286",
+        "barAway": "#097aff",
+        "linePrimary": "#097aff",
+        "lineSecondary": "#ffc857",
+        "grid": "rgba(255, 255, 255, 0.08)",
+        "axis": "rgba(255, 255, 255, 0.6)",
+        "tooltipBackground": "#121845",
+        "tooltipBorder": "rgba(255, 255, 255, 0.12)"
+      },
+      "misc": {
+        "badgeBackground": "rgba(9, 122, 255, 0.12)",
+        "pillBackground": "rgba(255, 255, 255, 0.04)",
+        "avatarRing": "#097aff",
+        "focusRing": "rgba(9, 122, 255, 0.45)"
+      }
+    },
+    "typography": {
+      "fontFamily": {
+        "base": "Satoshi, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      },
+      "fontSize": {
+        "xs": 11,
+        "sm": 12,
+        "md": 14,
+        "lg": 16,
+        "xl": 18,
+        "2xl": 22,
+        "3xl": 28
+      },
+      "fontWeight": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      },
+      "lineHeight": {
+        "tight": 1.1,
+        "snug": 1.2,
+        "normal": 1.4,
+        "relaxed": 1.6
+      },
+      "styles": {
+        "pageTitle": {
+          "fontSize": "2xl",
+          "fontWeight": "bold",
+          "lineHeight": "tight",
+          "letterSpacing": -0.4
+        },
+        "sectionTitle": {
+          "fontSize": "xl",
+          "fontWeight": "semibold",
+          "lineHeight": "snug",
+          "letterSpacing": -0.2
+        },
+        "cardTitle": {
+          "fontSize": "lg",
+          "fontWeight": "semibold",
+          "lineHeight": "snug"
+        },
+        "body": {
+          "fontSize": "md",
+          "fontWeight": "regular",
+          "lineHeight": "normal"
+        },
+        "label": {
+          "fontSize": "sm",
+          "fontWeight": "medium",
+          "lineHeight": "snug",
+          "uppercase": true,
+          "letterSpacing": 0.8
+        },
+        "statValue": {
+          "fontSize": "2xl",
+          "fontWeight": "bold",
+          "lineHeight": "tight"
+        },
+        "statLabel": {
+          "fontSize": "xs",
+          "fontWeight": "medium",
+          "lineHeight": "tight",
+          "uppercase": true,
+          "letterSpacing": 0.9
+        },
+        "buttonLabel": {
+          "fontSize": "sm",
+          "fontWeight": "semibold",
+          "lineHeight": "snug"
+        }
+      }
+    },
+    "spacing": {
+      "0": 0,
+      "xs": 4,
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "xl": 24,
+      "2xl": 32,
+      "3xl": 40
+    },
+    "radius": {
+      "none": 0,
+      "sm": 6,
+      "md": 10,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24,
+      "pill": 999
+    },
+    "shadow": {
+      "none": "none",
+      "soft": "0 12px 30px rgba(0, 0, 0, 0.45)",
+      "strong": "0 18px 45px rgba(0, 0, 0, 0.65)",
+      "focus": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 0 0 3px rgba(9, 122, 255, 0.45)"
+    },
+    "layout": {
+      "pageMaxWidth": 1440,
+      "navHeight": 72,
+      "cardGap": 24,
+      "gridGap": 24
+    }
+  },
+  "components": {
+    "button": {
+      "base": {
+        "fontStyle": "buttonLabel",
+        "borderRadius": "pill",
+        "paddingX": "lg",
+        "paddingY": "sm",
+        "gap": 8,
+        "height": 44,
+        "shadow": "soft",
+        "borderWidth": 0,
+        "iconSize": 18,
+        "focusRing": true
+      },
+      "variants": {
+        "primary": {
+          "background": "brand.primary",
+          "backgroundHover": "brand.primaryStrong",
+          "textColor": "text.inverse"
+        },
+        "primaryGhost": {
+          "background": "misc.badgeBackground",
+          "backgroundHover": "brand.primarySoftHover",
+          "textColor": "brand.primary"
+        },
+        "secondary": {
+          "background": "background.surfaceAlt",
+          "backgroundHover": "background.surfaceElevated",
+          "borderColor": "border.subtle",
+          "borderWidth": 1,
+          "textColor": "text.primary"
+        },
+        "icon": {
+          "background": "background.surfaceAlt",
+          "backgroundHover": "brand.primarySoft",
+          "textColor": "text.secondary",
+          "shape": "circle",
+          "size": 40
+        },
+        "tab": {
+          "background": "misc.pillBackground",
+          "backgroundActive": "brand.primary",
+          "textColor": "text.secondary",
+          "textColorActive": "text.inverse",
+          "borderRadius": "pill",
+          "paddingX": "xl",
+          "paddingY": "sm",
+          "height": 40
+        }
+      },
+      "states": {
+        "disabled": {
+          "background": "rgba(255,255,255,0.08)",
+          "textColor": "text.disabled",
+          "cursor": "not-allowed",
+          "shadow": "none"
+        },
+        "focus": {
+          "shadow": "focus"
+        }
+      }
+    },
+    "card": {
+      "base": {
+        "background": "background.surface",
+        "borderRadius": "xl",
+        "padding": "xl",
+        "shadow": "soft",
+        "borderColor": "border.subtle",
+        "borderWidth": 1
+      },
+      "variants": {
+        "primary": {
+          "background": "background.surface"
+        },
+        "elevated": {
+          "background": "background.surfaceAlt",
+          "shadow": "strong"
+        },
+        "stat": {
+          "background": "background.surfaceAlt",
+          "padding": "lg",
+          "headerLayout": "row-space-between",
+          "valueStyle": "statValue",
+          "labelStyle": "statLabel"
+        },
+        "playerProfile": {
+          "background": "background.surface",
+          "imageHeight": 260,
+          "imageBorderRadius": "lg",
+          "contentPaddingTop": "lg",
+          "badgeLayout": "row-wrap",
+          "badgeGap": 8
+        },
+        "chart": {
+          "background": "background.surfaceAlt",
+          "padding": "lg",
+          "headerSpacing": "md"
+        }
+      }
+    },
+    "topNav": {
+      "background": "background.surfaceAlt",
+      "height": 72,
+      "borderBottomColor": "border.subtle",
+      "borderBottomWidth": 1,
+      "paddingX": "2xl",
+      "itemsGap": 24,
+      "tabsComponent": "button.variants.tab",
+      "avatarSize": 32
+    },
+    "sidebarTab": {
+      "background": "transparent",
+      "backgroundActive": "background.surfaceAlt",
+      "iconSize": 18,
+      "borderRadius": "pill",
+      "paddingX": "lg",
+      "paddingY": "sm",
+      "textStyle": "body",
+      "textColor": "text.secondary",
+      "textColorActive": "text.primary"
+    },
+    "badge": {
+      "base": {
+        "fontStyle": "label",
+        "borderRadius": "pill",
+        "paddingX": "md",
+        "paddingY": 4
+      },
+      "variants": {
+        "pill": {
+          "background": "misc.pillBackground",
+          "textColor": "text.secondary"
+        },
+        "brand": {
+          "background": "misc.badgeBackground",
+          "textColor": "brand.primary"
+        },
+        "success": {
+          "background": "rgba(31, 210, 134, 0.16)",
+          "textColor": "status.success"
+        }
+      }
+    },
+    "chipFilter": {
+      "borderRadius": "pill",
+      "paddingX": "lg",
+      "paddingY": 4,
+      "height": 32,
+      "background": "misc.pillBackground",
+      "backgroundActive": "brand.primary",
+      "textStyle": "label",
+      "textColor": "text.muted",
+      "textColorActive": "text.inverse"
+    },
+    "input": {
+      "base": {
+        "background": "background.surface",
+        "borderColor": "border.subtle",
+        "borderWidth": 1,
+        "borderRadius": "pill",
+        "paddingX": "lg",
+        "paddingY": "sm",
+        "height": 40,
+        "textStyle": "body",
+        "placeholderColor": "text.muted",
+        "iconSize": 16,
+        "iconGap": 8
+      },
+      "states": {
+        "focus": {
+          "borderColor": "border.focus",
+          "shadow": "focus"
+        },
+        "disabled": {
+          "background": "rgba(255,255,255,0.04)",
+          "textColor": "text.disabled"
+        }
+      }
+    },
+    "tableRowPlayer": {
+      "height": 56,
+      "background": "transparent",
+      "backgroundHover": "background.surfaceAlt",
+      "borderRadius": "lg",
+      "paddingX": "lg",
+      "gap": 16,
+      "fontStyle": "body",
+      "columns": {
+        "player": {
+          "weight": 2
+        },
+        "club": {
+          "weight": 1
+        },
+        "price": {
+          "weight": 1,
+          "align": "right"
+        },
+        "action": {
+          "weight": 0,
+          "align": "right"
+        }
+      }
+    },
+    "avatar": {
+      "size": 40,
+      "borderRadius": "pill",
+      "ringColor": "misc.avatarRing",
+      "ringWidth": 2
+    },
+    "chartBar": {
+      "height": 220,
+      "barRadius": 8,
+      "barGap": 8,
+      "categoryGap": 16,
+      "axis": {
+        "showXAxis": true,
+        "showYAxis": true,
+        "axisColor": "chart.axis",
+        "axisWidth": 1,
+        "labelStyle": {
+          "fontSize": "xs",
+          "fontWeight": "medium"
+        }
+      },
+      "grid": {
+        "showHorizontal": true,
+        "showVertical": false,
+        "stroke": "chart.grid",
+        "strokeDasharray": "4 4"
+      },
+      "series": [
+        {
+          "id": "home",
+          "label": "At home",
+          "color": "chart.barHome"
+        },
+        {
+          "id": "away",
+          "label": "Away",
+          "color": "chart.barAway"
+        }
+      ],
+      "tooltip": {
+        "background": "chart.tooltipBackground",
+        "borderColor": "chart.tooltipBorder",
+        "borderRadius": "md",
+        "paddingX": "md",
+        "paddingY": "sm",
+        "shadow": "soft",
+        "labelStyle": {
+          "fontSize": "xs",
+          "fontWeight": "medium"
+        },
+        "valueStyle": {
+          "fontSize": "sm",
+          "fontWeight": "semibold"
+        }
+      },
+      "legend": {
+        "position": "top-right",
+        "layout": "horizontal",
+        "itemGap": 12,
+        "markerSize": 10,
+        "labelStyle": {
+          "fontSize": "xs",
+          "fontWeight": "medium"
+        }
+      }
+    },
+    "chartLine": {
+      "height": 200,
+      "strokeWidth": 2,
+      "dotRadius": 4,
+      "activeDotRadius": 6,
+      "axis": {
+        "showXAxis": true,
+        "showYAxis": false,
+        "axisColor": "chart.axis",
+        "axisWidth": 1,
+        "labelStyle": {
+          "fontSize": "xs",
+          "fontWeight": "medium"
+        }
+      },
+      "grid": {
+        "showHorizontal": true,
+        "showVertical": false,
+        "stroke": "chart.grid",
+        "strokeDasharray": "4 4"
+      },
+      "series": [
+        {
+          "id": "primary",
+          "label": "Price",
+          "color": "chart.linePrimary"
+        }
+      ],
+      "tooltip": {
+        "background": "chart.tooltipBackground",
+        "borderColor": "chart.tooltipBorder",
+        "borderRadius": "md",
+        "paddingX": "md",
+        "paddingY": "sm",
+        "shadow": "soft"
+      }
+    },
+    "statGrid": {
+      "columns": 2,
+      "gap": "lg",
+      "item": {
+        "background": "background.surface",
+        "borderRadius": "lg",
+        "paddingX": "lg",
+        "paddingY": "md",
+        "labelStyle": "statLabel",
+        "valueStyle": "statValue"
+      }
+    },
+    "pillToggleGroup": {
+      "background": "background.surfaceAlt",
+      "borderRadius": "pill",
+      "padding": 3,
+      "gap": 4,
+      "item": {
+        "borderRadius": "pill",
+        "paddingX": "lg",
+        "paddingY": 4,
+        "height": 32,
+        "background": "transparent",
+        "backgroundActive": "background.surface",
+        "textColor": "text.muted",
+        "textColorActive": "text.primary",
+        "textStyle": "label"
+      }
+    },
+    "footerBar": {
+      "background": "background.surfaceAlt",
+      "height": 64,
+      "paddingX": "2xl",
+      "borderTopColor": "border.subtle",
+      "borderTopWidth": 1,
+      "layout": "row-space-between",
+      "textStyle": "body"
+    }
+  }
+}
