@@ -4,11 +4,7 @@ import QuickStatsBar from './QuickStatsBar';
 import PlayerStatsTable from '../player-stats/PlayerStatsTable';
 import EventTimeline from '../events/EventTimeline';
 import MatchStatsPanel from '../match-stats/MatchStatsPanel';
-import { matchService } from '../../services/matchService';
-import { playerService } from '../../services/playerService';
-import { eventService } from '../../services/eventService';
-import { statsService } from '../../services/statsService';
-import { websocketService } from '../../services/websocketService';
+import { getMatchInfo, getMatchStats, getPlayerStats, getMatchEvents } from '../../services/mockData';
 
 const MatchDashboard = () => {
   const [matchInfo, setMatchInfo] = useState(null);
@@ -16,24 +12,23 @@ const MatchDashboard = () => {
   const [playerStats, setPlayerStats] = useState([]);
   const [matchEvents, setMatchEvents] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [wsConnected, setWsConnected] = useState(false);
 
   useEffect(() => {
-    // Fetch initial data from REST API
+    // Simulate API calls to fetch data
     const fetchData = async () => {
       setLoading(true);
       try {
-        const [info, players, events, stats] = await Promise.all([
-          matchService.getMatchInfo(),
-          playerService.getPlayers(),
-          eventService.getTimeline(),
-          statsService.getOverallStats(),
+        const [info, stats, players, events] = await Promise.all([
+          getMatchInfo(),
+          getMatchStats(),
+          getPlayerStats(),
+          getMatchEvents(),
         ]);
 
         setMatchInfo(info);
+        setMatchStats(stats);
         setPlayerStats(players);
         setMatchEvents(events);
-        setMatchStats(stats);
       } catch (error) {
         console.error('Error fetching match data:', error);
       } finally {
@@ -42,41 +37,6 @@ const MatchDashboard = () => {
     };
 
     fetchData();
-
-    // Connect to WebSocket for real-time updates
-    const connectWebSocket = () => {
-      websocketService.connect();
-
-      websocketService.onMatchUpdate((data) => {
-        console.log('Received match update:', data);
-        // Update match info with new data
-        if (data.home_score !== undefined && data.away_score !== undefined) {
-          setMatchInfo(prev => ({
-            ...prev,
-            home_team: { ...prev.home_team, score: data.home_score },
-            away_team: { ...prev.away_team, score: data.away_score },
-            minute: data.minute,
-          }));
-        }
-      });
-
-      websocketService.onEventUpdate((data) => {
-        console.log('Received event update:', data);
-        // Add new event to timeline
-        if (data.event) {
-          setMatchEvents(prev => [data.event, ...prev]);
-        }
-      });
-
-      setWsConnected(true);
-    };
-
-    connectWebSocket();
-
-    // Cleanup on unmount
-    return () => {
-      websocketService.disconnect();
-    };
   }, []);
 
   if (loading) {
