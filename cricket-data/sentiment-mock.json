@@ -1,0 +1,103 @@
+[
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "warner_d",
+        "team_id": "australia",
+        "timestamp": "2025-11-24T19:11:00Z",
+        "sentiment_score": 0.75,
+        "sentiment_label": "positive",
+        "mention_count": 1250,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "maxwell_g",
+        "team_id": "australia",
+        "timestamp": "2025-11-24T19:15:00Z",
+        "sentiment_score": 0.85,
+        "sentiment_label": "positive",
+        "mention_count": 2100,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "archer_j",
+        "team_id": "england",
+        "timestamp": "2025-11-24T19:12:00Z",
+        "sentiment_score": -0.25,
+        "sentiment_label": "negative",
+        "mention_count": 890,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "buttler_j",
+        "team_id": "england",
+        "timestamp": "2025-11-24T19:20:00Z",
+        "sentiment_score": 0.45,
+        "sentiment_label": "positive",
+        "mention_count": 1560,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "smith_s",
+        "team_id": "australia",
+        "timestamp": "2025-11-24T19:18:00Z",
+        "sentiment_score": 0.60,
+        "sentiment_label": "positive",
+        "mention_count": 980,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "curran_s",
+        "team_id": "england",
+        "timestamp": "2025-11-24T19:25:00Z",
+        "sentiment_score": 0.30,
+        "sentiment_label": "neutral",
+        "mention_count": 650,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "warner_d",
+        "team_id": "australia",
+        "timestamp": "2025-11-24T19:30:00Z",
+        "sentiment_score": 0.80,
+        "sentiment_label": "positive",
+        "mention_count": 1890,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "maxwell_g",
+        "team_id": "australia",
+        "timestamp": "2025-11-24T19:35:00Z",
+        "sentiment_score": 0.90,
+        "sentiment_label": "positive",
+        "mention_count": 2450,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "root_j",
+        "team_id": "england",
+        "timestamp": "2025-11-24T19:40:00Z",
+        "sentiment_score": 0.15,
+        "sentiment_label": "neutral",
+        "mention_count": 720,
+        "source": "mock"
+    },
+    {
+        "match_id": "eng-aus-t20-2025-11-24",
+        "player_id": "starc_m",
+        "team_id": "australia",
+        "timestamp": "2025-11-24T19:45:00Z",
+        "sentiment_score": 0.55,
+        "sentiment_label": "positive",
+        "mention_count": 1100,
+        "source": "mock"
+    }
+]
+
