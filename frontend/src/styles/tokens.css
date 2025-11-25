@@ -1,0 +1,121 @@
+/* GoalGalaxy Design System - CSS Custom Properties */
+
+:root {
+  /* Brand Colors */
+  --color-brand-primary: #097aff;
+  --color-brand-primary-soft: #163b8f;
+  --color-brand-primary-soft-hover: #1b48b3;
+  --color-brand-primary-strong: #0260d1;
+
+  /* Background Colors */
+  --color-bg-app: #05071b;
+  --color-bg-surface: #0c0f29;
+  --color-bg-surface-alt: #121845;
+  --color-bg-surface-elevated: #161d4f;
+  --color-bg-overlay: rgba(2, 8, 40, 0.8);
+
+  /* Border Colors */
+  --color-border-subtle: rgba(255, 255, 255, 0.04);
+  --color-border-strong: rgba(255, 255, 255, 0.08);
+  --color-border-focus: #097aff;
+
+  /* Text Colors */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: rgba(255, 255, 255, 0.75);
+  --color-text-muted: rgba(255, 255, 255, 0.55);
+  --color-text-disabled: rgba(255, 255, 255, 0.32);
+  --color-text-inverse: #05071b;
+
+  /* Status Colors */
+  --color-status-success: #1fd286;
+  --color-status-warning: #ffc857;
+  --color-status-danger: #ff4b5c;
+  --color-status-info: #38b6ff;
+
+  /* Chart Colors */
+  --color-chart-bar-home: #1fd286;
+  --color-chart-bar-away: #097aff;
+  --color-chart-line-primary: #097aff;
+  --color-chart-line-secondary: #ffc857;
+  --color-chart-grid: rgba(255, 255, 255, 0.08);
+  --color-chart-axis: rgba(255, 255, 255, 0.6);
+  --color-chart-tooltip-bg: #121845;
+  --color-chart-tooltip-border: rgba(255, 255, 255, 0.12);
+
+  /* Misc Colors */
+  --color-badge-bg: rgba(9, 122, 255, 0.12);
+  --color-pill-bg: rgba(255, 255, 255, 0.04);
+  --color-avatar-ring: #097aff;
+  --color-focus-ring: rgba(9, 122, 255, 0.45);
+
+  /* Typography */
+  --font-family-base: 'Satoshi', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --font-size-xs: 0.6875rem; /* 11px */
+  --font-size-sm: 0.75rem; /* 12px */
+  --font-size-md: 0.875rem; /* 14px */
+  --font-size-lg: 1rem; /* 16px */
+  --font-size-xl: 1.125rem; /* 18px */
+  --font-size-2xl: 1.375rem; /* 22px */
+  --font-size-3xl: 1.75rem; /* 28px */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.1;
+  --line-height-snug: 1.2;
+  --line-height-normal: 1.4;
+  --line-height-relaxed: 1.6;
+
+  /* Spacing */
+  --spacing-0: 0;
+  --spacing-xs: 0.25rem; /* 4px */
+  --spacing-sm: 0.5rem; /* 8px */
+  --spacing-md: 0.75rem; /* 12px */
+  --spacing-lg: 1rem; /* 16px */
+  --spacing-xl: 1.5rem; /* 24px */
+  --spacing-2xl: 2rem; /* 32px */
+  --spacing-3xl: 2.5rem; /* 40px */
+
+  /* Border Radius */
+  --radius-none: 0;
+  --radius-sm: 0.375rem; /* 6px */
+  --radius-md: 0.625rem; /* 10px */
+  --radius-lg: 1rem; /* 16px */
+  --radius-xl: 1.25rem; /* 20px */
+  --radius-2xl: 1.5rem; /* 24px */
+  --radius-pill: 624.9375rem; /* 999px */
+
+  /* Shadows */
+  --shadow-none: none;
+  --shadow-soft: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --shadow-strong: 0 18px 45px rgba(0, 0, 0, 0.65);
+  --shadow-focus: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 0 0 3px rgba(9, 122, 255, 0.45);
+
+  /* Layout */
+  --layout-page-max-width: 90rem; /* 1440px */
+  --layout-nav-height: 4.5rem; /* 72px */
+  --layout-card-gap: 1.5rem; /* 24px */
+  --layout-grid-gap: 1.5rem; /* 24px */
+
+  /* Component Specific */
+  --card-bg: var(--color-bg-surface);
+  --card-radius: var(--radius-xl);
+  --card-padding: var(--spacing-xl);
+  --card-shadow: var(--shadow-soft);
+  --card-border: 1px solid var(--color-border-subtle);
+
+  --button-height: 2.75rem; /* 44px */
+  --button-radius: var(--radius-pill);
+  --button-padding-x: var(--spacing-lg);
+  --button-padding-y: var(--spacing-sm);
+
+  --badge-radius: var(--radius-pill);
+  --badge-padding-x: var(--spacing-md);
+  --badge-padding-y: 0.25rem; /* 4px */
+
+  --table-row-height: 3.5rem; /* 56px */
+  --table-row-radius: var(--radius-lg);
+}
