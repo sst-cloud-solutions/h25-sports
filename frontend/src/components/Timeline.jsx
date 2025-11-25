@@ -3,11 +3,11 @@ import React from "react";
 export default function Timeline({ events }) {
   return (
     <div className="card p-3 shadow-sm">
-      <h5>Live Timeline</h5>
-      <div style={{ maxHeight: "400px", overflowY: "auto" }}>
+      <h5 className="mb-3">Live Timeline</h5>
 
+      <div style={{ maxHeight: "400px", overflowY: "auto" }}>
         {events.length === 0 && (
-          <p className="text-muted">No live events yet...</p>
+          <p className="text-muted">No live events yet…</p>
         )}
 
         {events.map((e, i) => (
@@ -26,7 +26,9 @@ export default function Timeline({ events }) {
             )}
 
             {e.raw?.commentary && (
-              <div className="small text-secondary">{e.raw.commentary}</div>
+              <div className="small text-secondary">
+                {e.raw.commentary}
+              </div>
             )}
           </div>
         ))}

@@ -4,16 +4,22 @@ export default function Heatmap({ positions }) {
   const canvasRef = useRef();
 
   useEffect(() => {
-    if (!positions) return;
-
     const canvas = canvasRef.current;
     const ctx = canvas.getContext("2d");
 
     const width = canvas.width;
     const height = canvas.height;
 
+    // Background
     ctx.fillStyle = "#1a1a1a";
     ctx.fillRect(0, 0, width, height);
+
+    if (!positions || Object.keys(positions).length === 0) {
+      ctx.fillStyle = "white";
+      ctx.font = "16px Arial";
+      ctx.fillText("Waiting for player positions...", 20, 40);
+      return;
+    }
 
     Object.entries(positions).forEach(([player, p]) => {
       const x = (p.x / 100) * width;

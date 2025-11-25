@@ -28,12 +28,17 @@ io.on("connection", (socket) => {
   });
 });
 
-// PUBLISH EVENT TO FRONTEND
+// Normalize + Publish Event
 async function publishEvent(event) {
+  event.minute = event.minute ?? event.raw?.minute ?? 0;
+  event.event_type = event.event_type ?? event.raw?.event_type ?? "unknown";
+  event.sub_type = event.sub_type ?? event.raw?.sub_type ?? "";
+  event.team = event.team ?? event.raw?.team ?? "";
+
   io.to(event.matchId).emit("match:update", event);
 }
 
-// START ALL FEEDS (IMPORTANT)
+// START FEEDS
 startPublishing("match_1001", "player-positioning-feed.json", publishEvent, 1500);
 startPublishing("match_1001", "commentary-feed.json", publishEvent, 2000);
 startPublishing("match_1001", "scoring-feed.json", publishEvent, 3000);

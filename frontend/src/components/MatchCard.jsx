@@ -2,17 +2,13 @@ import React from "react";
 import Heatmap from "./Heatmap";
 
 export default function MatchCard({ match, prediction }) {
-  if (!match) return null;
-
   return (
-    <div className="card p-3 shadow-sm">
+    <div className="card p-4 shadow-sm mb-4">
       <h4 className="mb-3">Live Match</h4>
 
       <div className="d-flex justify-content-between">
         <h5>Blue United vs Red City</h5>
-        <h3>
-          {match.score.home} - {match.score.away}
-        </h3>
+        <h3>{match.score.home} - {match.score.away}</h3>
       </div>
 
       <div className="mt-4">
@@ -30,7 +26,7 @@ export default function MatchCard({ match, prediction }) {
             <p>Draw: {(prediction.drawProb * 100).toFixed(1)}%</p>
             <p>Away Win: {(prediction.awayProb * 100).toFixed(1)}%</p>
             <p>
-              Expected Score: {prediction.expectedScore.home} -{" "}
+              Expected Score: {prediction.expectedScore.home} -
               {prediction.expectedScore.away}
             </p>
           </div>
